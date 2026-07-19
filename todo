@@ -1,0 +1,56 @@
+Win!!! the hackthon Hackathon Annoucement (WRITING & DESIGNING HARNESSES to DEVELOP your PROJECTS)
+
+You'll be given a problem statement tomorrow and you have to reference today's session to be able to develop harness which you will ultimately used to write your projects.
+
+Your harnessed should be designed first using tldraw sdk and should showcase a real project implementation using that harness and should be presented using interactive manim video "OR" interactive html artfiact/demo and REPORT must be submitted.
+
+Your harness should be model agnostic and not dependent on any models and should do almost all things efficiently. 
+
+Please reference today's session - https://drive.google.com/drive/folders/1EtNxE-gNSGgmGl99rLi2fBVfOUKmWEAV?usp=sharing
+
+You won't be able to operate in hackathon without going through today's session. 
+
+PERKS:- 
+Public shoutout on my Linkedin
+Paid  contract to develop SBL's harness and chance to come as ai native research engineer and work from office at SBL to develop such harnesses.
+
+Briefing will start exactly at 10:10 AM IST and hackathon will start at 10:30 AM IST. 
+
+HACKATHON will end EXACTLY by 12:00 AM MIDNIGHT.
+
+He wants an abstraction that survives model changes.
+He repeatedly says "create an abstraction so that when something new comes (loops, graphs, memories), it fits into the abstraction."
+
+
+
+Project Idea
+        │
+        ▼
+Specification Harness
+        │
+        ▼
+Failure Discovery Harness
+        │
+        ▼
+Research Harness
+        │
+        ▼
+Architecture Harness
+        │
+        ▼
+Engineering Harness
+        │
+        ▼
+Evaluation Harness
+        │
+        ▼
+Deployment Harness
+
+
+this is a System Design Hackathon 
+see how superpowers library is made!
+
+for coding use context7 ?
+we need to use tldraw for system design of the harness
+and implement the engineering harness to show proof of work
+as usecase do engineering harness

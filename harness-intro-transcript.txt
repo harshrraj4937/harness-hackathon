@@ -1,0 +1,2336 @@
+0:02
+Perfect. So what we will do I will introduce a couple of things today and
+0:09
+mostly at least tomorrow and then the all the next sessions we're going to
+0:15
+work on uh um
+0:29
+yeah so I'm going to work on with people with respect to AI native engineering.
+0:34
+So when I say you know working with AI or or maybe let's say how to eventually
+0:40
+we have given you several tools such as genesis skill and I think somebody
+0:43
+actually came into my DMs and uh I think it was Abiji and uh stated that okay we
+0:50
+used uh several of our own which is genesis kit and maybe things like uh our
+0:55
+agent SW kit to be able to come up and develop something.
+1:01
+But answer me one thing. How does
+1:06
+an organization let's say they have 300 people, 400 people, how do they work? I
+1:12
+mean any thoughts on how do they work? Usually
+1:20
+are they perfect from the first day itself or you know they evolve over the
+1:24
+period of a time and suddenly the processes of a 200 uh people company is
+1:30
+kind of uh much better and in terms of much optimized over the period of years
+1:36
+how does that happens that's the first question itself that will give birth to
+1:41
+a beautiful concept today but uh yeah anyone I mean how does it gives
+1:49
+Okay. What do people learn over time?
+2:07
+Mhm. Okay. But how do how do they collaborate
+2:12
+on such big projects? How do they collaborate?
+2:25
+Okay. Anyone else?
+2:41
+All right. We can take that as an example.
+2:50
+So let's say that there's a team that team has a principal software engineer
+2:55
+that team has a staff software engineer that team has a junior interns that team
+3:00
+has a senior interns and maybe senior software engineers or maybe data
+3:04
+scientists they have a machine learning engineers they have analytical team in a
+3:09
+particular project. What does this signify? How do they work
+3:13
+together collaboratively and what changes in the and what changes
+3:22
+in the today's world? Okay.
+3:37
+But how does the information route to each other?
+3:51
+Okay. So what we're going to do is a framework
+3:57
+and I think a very important framework of how you and and and how us as an
+4:04
+organization in terms of um how ESBL takes proper steps and why this is
+4:12
+relatively something pretty new because we all are living into a substance where
+4:17
+every day we are seeing something happening in the world and uh you know
+4:21
+we need to continuously keep on you know improving our expertise. By the morning
+4:26
+you wake up this this this guy who talked about loops he's suddenly talking
+4:31
+about graphs and and and by that time not everyone had already catched up. You
+4:37
+can actually count the number of people who catched up. Now the next day you
+4:41
+have graphs. So I tried to create abstraction to top of it. I mean I mean
+4:47
+we at SBL tried to create abstraction on top of it not because of let's say u
+4:53
+when I say abstraction previously we talked about loops right loops was
+4:58
+popularized by let's say people like uh Peter and or maybe you know the people
+5:03
+of claude code and maybe the people of openclaw the founders of those companies
+5:06
+eventually said okay the loops are the amazing part of it and suddenly they
+5:10
+come and tell okay now okay loops are good but have you heard about graphs in
+5:14
+the morning itself I think it's in few hours itself. Now the pace at which the
+5:19
+development and the conversations it is accelerating at the same time the
+5:25
+ability for us to catch up is getting extremely hard. Now the agenda for this
+5:30
+session is something similar is how do we create an abstraction to be able to
+5:39
+natively do AI native software engineering and and maybe AI native
+5:43
+engineering in one sense and this is why I have to charge my iPads it is um it is
+5:49
+charging and I'll show you in front of you by actually showing you actual
+5:52
+harnesses but the but in in in technical term we call that as a harness
+5:57
+engineering but do But tell me what do we used to call harness engineering
+6:02
+before AI? Do you know about harnessing? Harnessing
+6:06
+is basically how do you best use of your current uh let's say for the the way we
+6:12
+have genesis kits, right? So similarly we how do we how do you best make use of
+6:17
+your AI models or AI agents to be able to code for you to be able to work for
+6:21
+you. So help me understand uh how do you I mean define
+6:31
+a process of harnessing basically harnessing is a
+6:36
+definition if if if if you define it specifically it's all it's it's it's
+6:39
+it's all about how do you work with agents in the most uh capable manner.
+6:45
+Tell me more about what do we used to call hardness engineering prior?
+6:50
+A simp a simple answer maybe to before AI in general.
+7:20
+anyone like what do we call okay software development life cycle
+7:26
+management amazing Okay. Anyone else?
+7:49
+Mhm. Okay. So, a native question comes. If building
+7:54
+has become so easier then why suddenly um I mean then then then why people will
+8:00
+still hire humans? If building has become easier and do you think building
+8:05
+has become easier? Okay. first draft has become easier.
+8:24
+Yeah. Yes. You're working on several projects
+8:32
+and I'm quite impressed by your projects and frankly speaking they're pretty
+8:36
+good. Why do you think engineering is difficult?
+8:52
+Okay. Okay. And it still require decisions, architectures, tradeoffs. So
+8:58
+I I have one question. Yesterday
+9:03
+I was sitting with my team at SPL and and
+9:09
+almost all the engineers who are not who who did not even open Twitter a day
+9:18
+and except a couple of them uh but but there's one engineer who did not open
+9:24
+the Twitter or maybe LinkedIn or is not updated.
+9:28
+He's always talking in terms of bad about AI in general. Let's put it let's
+9:33
+put it crudely like that. I'm in full plans to remove him but I'm also in full
+9:39
+plans to remove the people who are completely depend dependent upon AI. Now
+9:44
+there's a slight revision on
+9:51
+when we say building has become easier or when we say
+9:57
+you know we only require decisions architecture tradeoffs which is in at
+10:02
+most possible that okay how do you define architecture
+10:05
+but there's a slight difference on how we usually operate things which we I
+10:11
+mean work with AI in which we should really
+10:15
+And the things is advancing so much that we are the first generation I think we
+10:19
+are the first generation to be able to figure out that okay this is how to
+10:23
+think about in terms of uh harnessing in terms of engineering right it's not that
+10:29
+you have a predefined set of scope written by the industry previously we
+10:35
+had a predefined scope written by the industry the the curriculum is very
+10:39
+static suddenly the curriculum said oh it's not static It's we have a very new
+10:45
+things coming up now. People try to catch up with new things but ideally we
+10:51
+should be able to create abstraction that new things fit in in that
+10:55
+abstraction automatically. They don't need an extra step of learning. So I
+11:01
+will talk I'll start by hardness engineering and I will end by evals. So
+11:06
+eval which will continue the next week as well. But um today I want to
+11:12
+specifically talk on hardness engineering and tomorrow I want you all
+11:16
+to implement that hardness engineering whatever I had a conversation today
+11:20
+that's why I'm recording we put that up into the transcript and we take out
+11:24
+everything which we discussed and try to build a harness of our own
+11:28
+using Genesis and whatever you want to. So let me just come from my PC. Sorry.
+11:33
+Um, I may have to take a little break at
+11:39
+11:00, guys, for 5 minutes. So, just notifying prior.
+11:51
+Okay, I'm going to share the screen now. Hello,
+13:20
+Yeah, let me share
+13:38
+Confirm if my screen is visible, guys. Or zoom.
+13:46
+Spawn on time. Move it. Spawn on time. Perfect.
+13:57
+Let's get started. Let's write this. Oh.
+14:06
+Wait. Okay. I'll again repeat the question
+14:23
+because I think a few people have joined right away. Um the question is
+14:35
+if building has become easier and most of you are telling no has building
+14:41
+become easier and I want Muhit to answer because he's experienced person he's a
+14:44
+leadership person building with has become easier because of AI Okay.
+14:58
+Is it yes or is it no? You guys can open up your mic and tell
+15:05
+and tell me the reason specifically for it.
+15:13
+Yeah. Mo feel free to open up your mic and maybe talk about it.
+15:19
+uh yeah I mean uh code generation part is uh becoming easier. So that is kind
+15:26
+of a commodity that we are seeing over the period code generation but uh the
+15:32
+judgment part uh or planning part that requires careful planning. So in if that
+15:40
+case building is including judgment then no but when we're talking building as a
+15:46
+part of code generation or artifact generation then yeah it is yes so it
+15:50
+depends that's what my take on it. Okay. Anyone else
+16:03
+>> David?
+16:06
+>> Yeah project. Tell me.
+16:10
+>> Yeah. So in the extended expansion of mo uh I have built token like coding agent.
+16:17
+So code generation is easy. the version one then I tested it with simple uh
+16:23
+Nvidia model and suddenly the context is uh 92% is wasted in just one prompt
+16:31
+because I am because I I am not judgment anything like I'm using line graph and
+16:37
+every conversation I put as a context no caching no sub aents nothing I just let
+16:44
+AI outsource everything then I think about system design and everything And
+16:49
+another part is uh understanding is also a bottleneck like recent video in AI
+16:53
+engineering channel I watch that if you understand if you want to understand
+16:59
+every line of code that's also a waste of time because uh AI is is good at
+17:05
+generating code uh but we need to just think about like
+17:10
+you give scale like security engineering distributed system
+17:14
+when we use those scale uh most of the lowle system design is uh are sorted out
+17:21
+I guess. So main part is back end and system design
+17:27
+in the engineering part and for particular AI part evaluation plus
+17:31
+orchestration AI agent that's considering important I get I guess
+17:37
+>> great amazing
+17:40
+>> so let me give you my thoughts and uh and I completely agree with everyone out
+17:48
+there that we need judgment we need taste Let's call it a taste. We need to
+17:54
+analyze the failure modes. Failure can only happen once we deploy the first
+17:58
+version. We need to be able to understand uh because I saw the recent
+18:03
+video also by from a engineer channel which is understanding is a new
+18:07
+bottleneck. Everything around coding has become bottleneck the highle system
+18:11
+design low-level system design at some point of time. Taking accounts of
+18:15
+economics, taking account of observability, taking accounts of every
+18:18
+single aspect of the life cycle. My work is is in my opinion this is
+18:26
+completely what I observe after watching all the ICML papers. So recently this
+18:32
+ICML happened and I watched almost I mean we
+18:36
+ingested the thing aggressively and then there total of 6,000 papers were
+18:40
+submitted and few things I observed and in my opinion
+18:47
+it gives and there's this all amazing things which you talked about it gives a
+18:52
+birth to a word known as harness
+18:59
+engineering Everything comes around it. Whether you
+19:04
+call as a loops, whether you call it graph or whether you call it taste, you
+19:09
+call it understanding everything. So what are the types of hardness
+19:14
+engineering? What is hardness engineering? Anyone?
+19:20
+First of all, let's clear that. What is hardness engineering? Yes.
+19:24
+>> Basically orchestration of agents.
+19:28
+>> Okay. I'll put that crudely. Orchestration.
+19:38
+>> Anyone else? Which is the correct word by the way.
+19:42
+Orchestration, which is to be able to use our models in the best possible way
+19:47
+to be able to orchestrate your models in the best possible way. Not every time
+19:51
+you will need Ferrari, you need uh a good commute also to travel in the city
+19:56
+as itself. So hardness is more about how do you best utilize the thing. But I
+20:03
+went a little deeper which is a formal definition given by the I mean our
+20:07
+studios. But if you think about it, there are two types of harnesses.
+20:27
+The first type of harness which which I call that is specification harness.
+20:32
+Now this is where your taste judgment
+20:39
+or maybe other ideas which will your system design will come and code harness
+20:44
+is what you'll be eventually doing the you can completely create a very
+20:48
+interesting code and you'll end up doing the wrong thing by the end of the day.
+20:54
+So when you classify there are technically two types of harnessing. The
+21:00
+first one is specifications that what you're building
+21:05
+and second is coding it out which is basically the developmental part of it.
+21:10
+You can choose to not do this. You can choose to not do this and suddenly you
+21:17
+can say that you have some project idea. If you have not spent a good time into
+21:21
+your project idea what you will produce is going to be absolute piece of [ __ ]
+21:26
+and then you won't be able to know what you have produced.
+21:29
+your AI is extremely good will will do something I mean it will do amazing
+21:33
+stuff there which means it will do some coding and by the way I'm not saying
+21:37
+amazing coding it will do some coding because I'm going to talk about each
+21:40
+harnessing what do we mean by harnessing so let's say I'll take a real example
+21:47
+tell me I was shocked by myself that I was able to potentially
+21:56
+work probably produce an output at 10x level
+22:03
+than what our engineer from the last one year did which I did in the 2 months
+22:10
+specifically and and our lead engineer I mean we we pay him a lot and suddenly we
+22:15
+saw I am not from a JS background I am not from NodeJS background I am not from
+22:21
+such full stack developmental background I am not a designer at all but the speed
+22:27
+at which I was able to create and then generate revenue from it has already
+22:34
+bypassed the lead engineer out there in second brain labs and there's a reason
+22:39
+I'm going to talk about that and that's why I'm eventually talking about this
+22:42
+today is what is my process but I'm not a nojs guy I'm not a JS guy but still I
+22:49
+was able to integrate the whole because SBL is such a large codebase I was able
+22:53
+to integrate that in inside it understand every single thing which I
+22:56
+have written I can I can actually point it out. You tell me where whatever thing
+23:00
+I may not know JavaScript, but I actually know the implementation part of
+23:03
+it. I can actually point the code where it you that logic lies at the same time.
+23:09
+But if you think about it, what just happened is
+23:15
+me not being able to natively come from the domain, but being able to
+23:20
+drive a revenue output of probably 10x of what that engineer did in the entire
+23:27
+year. When you think about a skill which when
+23:33
+I abstract it, it's a very simple skill. Harnessing from spec point of view and
+23:41
+harnessing from code point of view is how do you define your system and how
+23:49
+do you code your system now help me understand what is
+23:57
+harnessing spec specifications let's say you're building your coding agent you
+24:02
+know you're building your coding agent initially you prescribed something but
+24:07
+suddenly After some time you started seeing the failure modes. Could it have
+24:11
+been prevented? If yes, how?
+24:22
+Yeah. So like I missed some basic thing, basic
+24:27
+engineering thing, not AI thing like something like caching the system
+24:33
+prompts, not uh sending it at each and every session to each and every sub
+24:38
+agents. we can catch that part that that reduce I think 40% 60% of the quantity
+24:47
+itself
+24:48
+>> perfect yeah
+24:51
+>> okay anyone else how do we harness the spec
+24:57
+>> by instructions
+24:59
+>> okay instruction
+25:00
+>> instruction
+25:04
+>> so basically exactly telling or configuring agent
+25:10
+how we want our test.
+25:12
+>> Okay, understood. Good.
+25:17
+>> Uh the SW kit is kind of a harness I would say that provide.
+25:22
+>> Yes, that that gives a domain knowledge of other domains as well at the same
+25:26
+time.
+25:27
+>> Yes, LLM wiki as well kind of I I feel that. Yeah.
+25:34
+>> Okay, great. Let me tell you what I think about and
+25:39
+somewhat similar but I tried to create the abstraction on top of it.
+25:45
+Let's say I was I'll tell you a real example. I was working on a beautiful um
+25:52
+line and um which is
+26:06
+okay. So I was actually working on the which is which is SBU 2.0 to which is
+26:14
+basically a very interesting um product. I did a huge mistake. I created the plan
+26:23
+of what I envisioned and that what I call as spec and then I went ahead and
+26:28
+then started to work with it. Suddenly in the middle of our I mean I mean when
+26:34
+I was coding the whole thing I was losing my control of my agent. I did not
+26:40
+know what it was doing. Even though my harnessing of my coding is quite
+26:44
+amazing, the way I operate at such levels and the
+26:48
+way I have things but suddenly what even the best
+26:53
+harnessing of the code was not producing the thing which I wanted. So obviously I
+26:58
+scrapped everything out and then what I did I eventually opened a pure Google
+27:05
+docs. Okay. I sat with my team and then said,
+27:11
+"Hey, let's define every single thing that my user will do. Let's assume that
+27:18
+we have a final product. What do we envision?"
+27:22
+For example, let me tell you what we did.
+27:33
+I'll share this So what we did we sat and then defined
+28:08
+several workflows I mean in terms of what SSB
+28:12
+build 2.0 is so we were designing as 2.0 to MCP and we did not eventually start
+28:17
+to code. We said okay let's sit and define what our user end workflow would
+28:21
+look like. Assume that you have your product.
+28:25
+You're going to have your MC. You're going to have your amazing product. And
+28:29
+what you do, you write what my product will be capable of doing. And
+28:35
+you have everything ready. Either you can have a discussion with your GPT or
+28:41
+usually in real world it happens a discussion with your team where you sit
+28:45
+and think about from the all the angles. For example, this is one such um
+28:53
+example of how my user would interact with this
+28:57
+bill MCP 2.0 which is we sell something like this. Can you discover the discover
+29:02
+the top 500 companies that match it? Identify the best decision makers.
+29:05
+Enrich every company executive with company intelligence etc etc. And then
+29:10
+we write the output of it. So output let me show you what it will look like.
+29:26
+So let's say somebody prompted then the output would post the so the output of
+29:31
+that and what the actual test case would look like is okay something like this.
+29:37
+So when I say it should be able we should be able to define a set of input
+29:44
+and and this is used to what we usually used to do right we used to define the
+29:48
+sample inputs and what comes out of it a set of sample
+29:53
+outputs now it can be step one first of all I will talk about in this
+29:59
+evaluation but output would be okay let's say the top 500 companies who
+30:05
+matches but do you that there is another level
+30:08
+of output into this. What is that another level of output?
+30:13
+That's correct, Rajita. We talking about a clone of a real user here. Imagining a
+30:18
+particular user what it they they would actually think about it. But right now,
+30:23
+let's say that this is the let's say if somebody wants to use as well 2.0, they
+30:28
+will prompt this. They are selling some ASAs software. They can analyze this,
+30:33
+discover the top 500 companies, match it, identify the decision makers, enrich
+30:37
+every company executive with etc etc. The output, the end state
+30:44
+is 500 companies. What is so can we call this as a
+30:53
+correct? Okay, sure. How do we ensure that output is correct?
+30:59
+How do we imagine the output is correct? Remember your carben challenge
+31:08
+reliability. It was not just testing the final state. It was we also define the
+31:17
+trajectories. First it should do this.
+31:24
+Second it should do this. Third, it should do this.
+31:30
+Fourth, it should do this. Fifth, it should do this. ETC etc. ETC.
+31:41
+We are talking about you developing in a specifications point
+31:47
+of view a set of samples, inputs and outputs. Not samples real world the the
+31:53
+way you imagine your real user to use it.
+31:57
+what will be the trajectory of your AI agent to do it and what will be the
+32:01
+output of it. This will be eventually we'll learn this in evaluation
+32:06
+but please remember that what I did I created it okay first but first it
+32:11
+should do this second third fourth etc etc and ultimately so then what if a
+32:18
+wrong 500 companies come from your agent you can actually debug where in which
+32:23
+trajectory it failed but because you are here you are the human defining the set
+32:28
+of actually writing by hand that this is the trajectory it should take. You
+32:34
+create a very very brute force program where it is actually doing what you
+32:39
+want. You're very scrap out. Nothing interesting. You're not even creating
+32:43
+some orchestration but creating a set of examples to be able to do first, second,
+32:49
+third, fourth, fifth, sixth and then reach the output.
+32:53
+Similarly, you'll create multiple examples.
+32:57
+For example, I'm attending a SAS TR next week. I'm going to have input. I'm going
+33:02
+to have trajectory to achieve the output.
+33:10
+By this you know what matters your experience of
+33:17
+designing or being able to design such evaluation frameworks or maybe such
+33:24
+statements or input and output frameworks for you to be able to
+33:27
+actually use this in real life. And this is not a real concept by the
+33:32
+way. I mean this is not a rocket science. I think if you if if if if
+33:35
+you're from that background where we used to actually create these kind of
+33:39
+stuff which means what our end product will look like by the end of the day.
+33:44
+Right? So the first itself is how do you envision the the the vision? Let's
+33:49
+assuming that you already have it. How do you envision the thing your
+33:52
+imagination your taste your your actual things. Let's say you are building a
+33:57
+coding agent. You can actually ask your GPT to suggest you all maybe 50 60 70 80
+34:03
+90 hundreds of such examples of how a user would use your agent.
+34:09
+Define those prompts and then define the trajectory of those prompts of what the
+34:16
+end user will actually end up using and what should be the ideal output. In the
+34:20
+terms of AI engine AI, we call this a
+34:25
+reinforcement learning, right? But I'm not talking about reinforcement
+34:29
+learning. This is a concept taken from reinforcement learning where I would
+34:33
+ideally want to define its set of behaviors in such a generalizable way so
+34:39
+that it can actually perform pretty well in the real world. Now let's assume that
+34:45
+you that you see your agent can actually be wrong on this data. For example,
+34:51
+let's say that you have a certain set of experience, but it's not always that
+34:55
+your trajectory is always the best one. Am I correct? Right. I mean, the way you
+35:00
+think about it, your trajectory might be wrong as well. Your your your your
+35:04
+definition of output might be wrong as well. Your definition of input might be
+35:08
+wrong as well. Now, that's where your team comes in comes into the play.
+35:13
+That's where your whole organization comes into the play.
+35:17
+You don't have to really imagine the the consequence of what will go wrong
+35:24
+like I mean let's say if I ask you to define a set of inputs and outputs for a
+35:29
+medical u use case will you be able to do of course not you won't be able to do
+35:36
+because you're the best medical person no you're not the best medical person to
+35:39
+define what should be an ideal trajectory out of it you can define what
+35:45
+can be an input Right? You can you can actually simulate
+35:48
+maybe 100, 200, 300 people and then come up with what can be a possible input.
+35:53
+But can you really define what can be the possible solution to that input?
+35:59
+Till certain extent, yes. But is this is that the best one? No. That's not the
+36:04
+best trajectory. That's where your domain experts come comes into play or
+36:08
+maybe your thinking to talk with your team to be able to develop such
+36:12
+examples. Now if I let let me now share my um uh
+36:21
+this thing if I talk about your spec spec is like a
+36:32
+the harness which you have to develop a uh in space specification is being able
+36:37
+to come up with a right set of design and that design is not just plan. Hey,
+36:45
+can you hey hey hey hey hey hey hey hey hey hey hey uh whatever your coding
+36:48
+agent can you just tell me the plan? No the in reality you will actually
+36:53
+simulate at least 10 to 20 or maybe hundreds or 200s of such user who will
+37:00
+use your program. You will want to see your end product before you even think
+37:06
+about going into the coding. You will want you you want your you'll
+37:12
+want a specific HTML file to imagine how your thing will look like. You want to
+37:18
+view your end product before it is even it is built.
+37:26
+Now how do we view? As I told we eventually will say okay we'll simulate
+37:30
+input trajectory and output.
+37:35
+By the way, it will depend what you're building in coding agents. Sure, what is
+37:40
+the input? What is the trajectory and what is the output? But in other
+37:44
+applications, it might it might not be just trajectories. It might be states,
+37:48
+it might be any other aspects to it. So if you were to imagine, okay, this is
+37:54
+I'm building coding agent, I'm building this project. What is going to be my
+37:58
+next end user? Can I create 20, 30, 100 or 200 of such input and output examples
+38:05
+so that I can imagine my end workflow. Now let's assume that you created the
+38:12
+data set or of imagination of what would your user would use this if the product
+38:17
+existed today. What you going to do? You want to design
+38:22
+now which is system
+38:29
+which is going to be a major part. Let's say that you are designing a memory
+38:34
+system or let's say I'll take an example of Dhavat coding agents.
+38:38
+So he was designing a coding agent. He said that I
+38:47
+implemented caching that reduced over 40%. Correct?
+38:56
+I mean that that actually helped us to retain the maybe tokens usage over to
+39:00
+40%. Or let's say that you're building some
+39:04
+me memory agent where you're storing memory in a very good possible way.
+39:10
+Correct? You're storing your memory three different types of memories which
+39:13
+you talked about. is storing those memories in your database in a beautiful
+39:16
+manner. Now think about it a little bit.
+39:24
+If you can
+39:27
+instead of directly getting to the caching,
+39:31
+can you just write down the failures? Failures one, failures two, failures
+39:38
+three, failures four, failures five, failures six. Where will you take out
+39:43
+all these failures from all your data set which you created? When you create
+39:48
+your data set, you'll eventually figure out okay there might be a problem of
+39:51
+caching in this. You want to create those trajectories where the user is
+39:57
+going to make a problem for sure. Right? So what you want to do you want
+40:03
+to say okay f_sub_1 is this f_sub_2 failure mode three failure mode four
+40:10
+failure number five failure number six you'll automatically find there is some
+40:15
+at point caching there is some at point some other issue there's some at point
+40:19
+some other issue etc etc etc etc there might be not just failure modes there
+40:24
+can be your so your failure modes is highly dependent upon what you call as a
+40:29
+failure if you Remember in carben challenge what was our failure? Our
+40:34
+reliability problem what was our failure?
+40:39
+If we cannot reach to the final answer that's a failure. If you cannot satisfy
+40:45
+a particular user for example if you're asking the user if the user preferences
+40:50
+of opening a sunroof is already set at 50%. You're asking that user to hey can
+40:55
+you tell me your preferences once again which means resolving ambiguity or
+40:59
+customer satisfaction. And if you're not able to do that, that is also a failure.
+41:03
+A failure is not just the error which comes out of it. A failure is the
+41:07
+beautiful business metric which is which is set by the whole organization. For
+41:13
+example, is it reaching the final state? Of course. If it is not reaching the
+41:16
+final state, wrong. Is it satisfying the customer? No. That is also a failure.
+41:22
+Let's say your failure can be defined as is it producing something which it
+41:28
+should not. Hallisonation right that is also failure is it is it not able to
+41:33
+produce consistent result it is also a failure. So basically failure is not
+41:38
+just about getting an error. Failure has a more to deal with a very basic
+41:46
+understanding of business matrix which is what do we call the when you design
+41:52
+this all input trajectory and output you should be able to say Aayush it's not
+41:56
+just about getting an error it's also about okay by doing this according to
+42:02
+when somebody wants to use coding agents they want to make sure that it's it's
+42:07
+nice what does nice means can you define it s in terms of words. Whenever people
+42:12
+want to use coding agents, what expectations they have? They have that
+42:16
+okay, they want their agent to be extremely good. The token they they
+42:20
+should be using less tokens. The planning should be good. The
+42:24
+orchestration should be good. Suddenly the requirement of user it will be in
+42:29
+hundreds. Your failure modes will emerge out of
+42:34
+these hundreds of failures. So let's say you define those failures
+42:39
+f_sub1, f2, f_sub_3, f_sub_4, f5, f_sub6, f7. Now what you do?
+42:47
+Tell me you define the failure modes. What what will you do?
+43:08
+Okay. What shall we prioritize? You can move. You can open up your mic
+43:15
+guys. I mean we are just 15 people so we can talk.
+43:25
+So basically uh so first part of course prodation how
+43:31
+we can plan that uh or navigate the agent to uh not having those failure
+43:40
+modes. a consideration of planning around it
+43:46
+should
+43:46
+>> but I have a question let's say that you implement that that in one of the
+43:50
+trajectory as I told no failure modes can be used as satisfaction also
+43:56
+>> so how do you define your agent to be satisfied correct so you're correct
+44:00
+actually okay great think makes sense go ahead
+44:12
+So let's say that we have this 10 15 failure modes. What do we do about it?
+44:20
+>> One thing which you said okay I will make my agent to make sure that these
+44:24
+failures are meditated at least most of the failures which we get
+44:27
+>> reasoning about like uh we should be able to tell agent how to reason about
+44:32
+those failure modes.
+44:35
+>> How do we get to know that reasoning? How to know the reasoning to tell the
+44:39
+agent this is how you should reason
+44:44
+>> by again by instruction like
+44:47
+>> some kind of prompts or
+44:51
+>> okay
+44:53
+>> or maybe context. So how do we get
+44:56
+>> context prompts? How do we get the instructions context and prompts
+45:01
+me
+45:01
+>> memory? Okay, great. A beautiful example here is
+45:09
+I'll tell you a very interesting thing. A beautiful example over here is
+45:15
+you just told is it should have the right reasoning for it to have the right
+45:21
+reasoning. It should have the right instructions.
+45:23
+>> One more agent maybe.
+45:24
+>> Okay.
+45:26
+>> Another agent to be able to figure out. Okay.
+45:30
+But if you think about it to let's say a problem of caching comes
+45:41
+right it requires some reasoning let's say
+45:47
+some are you can have thousands of agents to do
+45:51
+this whatever but you need to be able to do something
+45:56
+for it so what you do you Go on internet
+46:04
+do something known as literature
+46:10
+review. What you do? You go in internet on
+46:16
+arrive or research papers and you said tell me how to solve how how you know
+46:21
+world is solving caching. How world is solving caching? Because you're not
+46:25
+aware of I mean we all want know what is going on in the world. So you will go
+46:30
+read 400 500 papers and figure out how companies attempted to resolve caching.
+46:37
+Based on that you will want your appro you'll choose the approach which
+46:42
+ultimately would make sense for your system. Maybe it can be one approach.
+46:46
+Maybe you want to have five different approaches to solve caching.
+46:50
+Maybe there is a several ways to think about how to think about caching. Maybe
+46:54
+there are several ways to think about how to store the memories. What we are
+46:58
+talking about? We are talking about having the iterative approach
+47:03
+to read everything which the world has worked till now the good important
+47:08
+papers or maybe some approaches engineering blocks
+47:13
+and then you're using that information to be able toate okay this is how I will
+47:18
+solve the failure mode one
+47:21
+>> which is caching. I have see I have still not went to the
+47:26
+engineering right now. I'm still at my defining the systems
+47:32
+right
+47:35
+>> similarly let's say that you have another problem in our memory system is
+47:40
+how do we store or identify the best memory to store what we will do that is
+47:47
+our failure mode in one of our failure mode which we observed from trajectory
+47:52
+is that it is not able to store the right information okay let's do the
+47:56
+literature thousands or 400, 500 of papers or
+48:00
+anything of that kind to be able to figure out what can be my possible
+48:05
+approach to that problem. And then you go ahead, you may write one
+48:12
+approach or you may write 20 such approaches at the same time
+48:17
+to be able to design and test. There can be several approaches by the
+48:22
+way. There can be not just one, hundreds of approaches to solve a problem. But
+48:26
+your ability by doing that and then figuring out acha now I have to
+48:30
+potentially go ahead and uh figure out this is how we need to work towards
+48:36
+now if you understand guys what I'm trying to tell you I'm trying to tell
+48:40
+you that think like a research engineer but at
+48:46
+the same time a business guy where I'm telling they there can be a possible
+48:52
+failure that failures we Still that is this is by the way harnessing around
+48:58
+specifications. We still not here by the way. We are
+49:02
+harnessing around specifications. If I'm able to define a set of
+49:10
+approaches for a particular failure modes for me it is going to be it's like
+49:16
+experiment design. Think think about it how clinical trials are done. We have a
+49:22
+hypothesis that if we do this approach,
+49:28
+we will be able to do this output wise. Your goal is to store the right memory
+49:33
+from the conversation. Hypothesis is an approach and there can be hundreds of
+49:39
+hypothesis to solve that problem not just one. What is hypothesis?
+49:44
+hypothesis is something which can be correct if if I
+49:50
+mean if if actually your output eventually is correct right we we want
+49:54
+to make sure it can be you can also reject the hypothesis or accept the
+49:58
+hypothesis based on your design let's say you had one approach in caching you
+50:03
+will design hypothesis in the way okay hypothesis one okay this is one we want
+50:07
+to test this out hypothesis two we want to test this let's say if you had asked
+50:12
+claude let's assume You would have asked Claude,
+50:18
+can it design hypothesis? Tell me
+50:24
+without just saying. Okay, you just ask can you design hypothesis? Will it will
+50:27
+will it be able to?
+50:34
+>> It will be pretty vague.
+50:36
+>> Very gen Exactly. Very generic and vague.
+50:40
+Very vague. Just try once and you'll notice suddenly
+50:45
+it will not have the exactly not without the context as well like let's say that
+50:49
+if you put your input trajectory and output suddenly it will not have any
+50:54
+context and it will develop very bad stuff. So basically you will want to
+50:59
+provide your agent with your failure modes with your input and out
+51:04
+trajectory. But there's one important missing lesson here which is it able to
+51:31
+physics your literature interview AI agents NLM
+51:37
+psychology to solve a problem saving the right memory is more has to
+51:44
+deal with how your how humans eventually save the memories
+51:48
+everyone everybody has implemented somehow same I mean nobody knows how the
+51:53
+thing works in the human mind but at least they have tried to mimic the
+51:57
+architecture but so the approaches which will come out of it is it all always
+52:02
+going from someone who did from AI. No, it can be from your physics space. It
+52:06
+can be from your psychological space. It might from psych cognitive research
+52:10
+space. It can be from maybe core machine learning. It can be some approaches
+52:13
+which is up there. You know, think about completely different domains. We are
+52:17
+talking about the interaction model not plus but interaction model of and when I
+52:23
+say multiplication model between cross fields and then you will see Claude is
+52:31
+doing something which is quite amazing that you given with the right context
+52:36
+and then you feed up maybe 400 500 papers of not just solving storage and
+52:45
+memory issue into your system. But more importantly, you are thinking from a
+52:50
+first principle and saying that how do humans store the information in the
+52:54
+first place itself. We can call this a constitution in
+53:09
+general. But here if you think about what we just did, we did a very
+53:14
+interesting aspect. is
+53:17
+being able to combine and concatenate domains. It's like our interaction
+53:23
+variables. We used to study in M ML stuff, right? Interaction variables
+53:28
+and then taking that in interaction variables. And then what I'm saying okay
+53:33
+this is this is my hypothesis. This is my I mean trajectory input and output.
+53:39
+By the way, this is going to be major concept when you study about eval but
+53:42
+trajectory input and output. These are examples
+53:46
+and then you have your another output which is
+53:51
+okay now this context becomes I want to do this okay let's create a an
+53:59
+hypothesis will be reframed by the problem itself storing and caching in an
+54:05
+AI agent is the problem but what is the fundamental problem for it to create
+54:12
+that problem the fundamental for it to create that
+54:17
+problem that there is some issue that's why there something is happening it is
+54:21
+not able to do this now think from the first principle okay how do humans store
+54:26
+and think from the information you want to go to maybe 1800s and figure out how
+54:30
+people eventually thought about it if you if you remember our learning analogy
+54:35
+has always been finding the trajectory of thinking to
+54:40
+solve a problem not the final state how people thought about the problem and may
+54:45
+have eventually scanned the whole history and then reached there. Suddenly
+54:48
+you'll notice that because other domains we are taking the information from other
+54:53
+domains and interacting it together in such a way that is producing results
+55:02
+which actually helps you to create approach and maybe help you in defining
+55:07
+the approach. So it's not always about your papers
+55:11
+around AI agents, your literature review around AI agents. It is extremely good
+55:16
+that you're able to come up come up with it. But I'm also saying it's not just
+55:20
+about use usage of the AI agents papers. It's about interacting your psychology
+55:26
+cognitive to solve that problem is going to be a very important you know aspect
+55:32
+of you to be able to solve this approach. So how do we write the harness
+55:38
+for it? By this this is a completely human harness. This is a very agent and
+55:43
+humans working together by themselves. Let's say you define your data of what
+55:51
+your end product will look like. You define your failure modes. Failure modes
+55:57
+is not always about an error. Please understand failure modes is dependent
+56:02
+upon your company.
+56:07
+Failure can as simple as the person says your you guys are bad. That is a failure
+56:12
+to a company. For example, airlines you just complain about an airline, right?
+56:18
+Do simple one tweet, they will hundreds of people start sorry sir, sorry sir,
+56:22
+sorry sir. The they they take that failure mode is extremely important. You
+56:26
+just tweet one thing about the government that the roads are not good.
+56:31
+You see the the number of calls which you get absolutely zero. So the failure
+56:36
+modes is depend upon how at scale you are and probably how what is the
+56:41
+priority of failure modes. But certainly if something if let's say uh in a
+56:45
+particular country maybe some uh someone outside from the country comes and then
+56:50
+kills maybe few people then calls a terrorist government scrap out the whole
+56:53
+country right because of that the failure mode that is the biggest failure
+56:58
+mode for them I mean I'm taking one one example of a very simple just to
+57:02
+distinguish the failure the failure modes is not just about your errors
+57:08
+it can be anything with respect to the context please define your failure modes
+57:12
+properly whenever you work and that failure mode should
+57:16
+automatically come from your data which you created and we'll talk about
+57:21
+how to create data in eval but then these failure modes you need to
+57:26
+be able to for every failure mode you need to be able to define approaches
+57:32
+how do you do approaches I just told right
+57:37
+you need a reasoning which suggested to get the reasoning you need to do the
+57:41
+literature review. To get the literature review, I'm going to do not just get the
+57:45
+AI agents, I'm going to combine the domains together. If it is a caching
+57:49
+problem, I will think from the first principle. What caused this caching
+57:53
+problem itself? How people because right now we
+57:58
+are living into this space where nothing is new. In my opinion, this is something
+58:03
+which people do in earlier 2000 or even AI winter days
+58:08
+and people have solved it fundamentally. In my opinion,
+58:13
+we have got so much synergy to be able to solve this systematically now. So
+58:20
+think think like this. We were still able to get our work done before AI
+58:27
+and we are still able to get our work done after AI. What changed is how you
+58:32
+eventually redesigned your system. There it used to take a lot of time, lot
+58:37
+of money, a lot of resources, lot of time, lot of call gates. Here it has
+58:41
+become much more powerful. But does it mean that we have completely reached
+58:45
+that level? No, not as of yet. But yeah, you define your approaches for every
+58:50
+failure modes. Can it be multiple approaches? Maybe
+58:57
+yes. One to P. One to P. There can be multiple approaches to solve that
+59:01
+problem. Now if you understand what I just told
+59:08
+these failure modes will give birth to what? These approaches these failure
+59:13
+modes to approaches will give birth to what
+59:24
+can we call that is components of your system. Can we call that
+59:31
+invariance of your system? Invariance is what? Non-negotiable things which your
+59:36
+system should always obey. Can we call some as edge cases?
+59:42
+Can we call some as a uh maybe
+59:46
+>> features?
+59:47
+>> Yeah. Features. Okay. Weights.
+59:52
+CI/CD where it should learn what it should continuously evade. Right
+59:57
+now it will give birth through a lot of such individual stuff
+1:00:03
+ultimately deciding your architectural which then your coding agent is
+1:00:07
+extremely powerful because right now it has everything
+1:00:11
+which it needs to it can suggest you you know what let's let's go ahead with
+1:00:16
+modular monolith architecture let's go ahead with microservices architecture
+1:00:20
+let's go ahead with this architecture it will suggest at that point of view if
+1:00:24
+you remember our AIP PR agent we went to the model monolith reason why wise we
+1:00:29
+had things defined so that we can actually see okay where things and how
+1:00:32
+the plan now please go ahead and create a plan MB
+1:00:37
+that's where you where you'll create your plans
+1:00:41
+now I'll come to this sometimes I'm not also in support of doing it right away
+1:00:47
+but let's say you created approach of your failure moods can you please tell
+1:00:52
+me because we are having independent
+1:00:58
+approaches. Is there a chance of them concatenating
+1:01:03
+with each other? For example, you solved one issue but because solving that issue
+1:01:09
+that regressed back into other failure modes and made it worse. Is it possible?
+1:01:14
+If yes, how do we solve it? You understand what what what I just
+1:01:29
+told I'm telling your approaches can collide with each other. Let's say you
+1:01:35
+implemented something in caching but that eventually
+1:02:34
+Uh, you're mute. I wish. Sorry. Sorry. No, I'm asking that
+1:02:41
+these there can be multiple approaches. Can they collide with each other? If
+1:02:45
+yes, what should we do about it? Oh uh like we can pick which is uh which
+1:03:06
+can give better ROI.
+1:03:09
+>> H okay great.
+1:03:13
+>> So you tell me
+1:03:15
+>> you're not able to answer right? I mean because you think okay this is a company
+1:03:18
+problem not I mean this is a problem which I have to discuss with some with
+1:03:21
+the person which I'm going to build the system right whether it's a business
+1:03:24
+whether it's you working on your own project is that correct
+1:03:28
+>> yeah it's a trade-off that we need to
+1:03:31
+>> exactly which is cost gain and sacrifice
+1:03:38
+can we sacrifice caching with storing the memory can we c sacrifice
+1:03:44
+uh this with that suddenly those questions will come. So how do we get to
+1:03:50
+know what are we sacrificing? That will be a business decision, right?
+1:04:00
+>> Okay. Amazing. Great. I mean, most of the time it's the you you you having a
+1:04:04
+conversation with your maybe the business to be able to figure out. But
+1:04:08
+there's an interesting way which I was reading.
+1:04:13
+Let me show what I was reading. And this is a blog by Taric.
+1:04:19
+And Taric is one of the Claude guy. And he given a beautiful statement around
+1:04:27
+Let me let me let me show it to you. Finding your unknowns.
+1:05:06
+Okay. You know, okay. This is
+1:05:09
+>> Yes. It's It's like KK is known knowns.
+1:05:14
+>> Yeah.
+1:05:15
+>> KU is known unknowns. UK is unknown known. And UyU is unknown
+1:05:21
+unknowns. So K is again I am speaking. The first one is what is in your prompt
+1:05:28
+which means what you tell the agent. You tell build me the coding agent
+1:05:35
+or maybe whatever you have designed. Okay. From all that by the way we reach
+1:05:41
+here by doing that. Don't don't just put it out anything. Your voting agent
+1:05:46
+should be like okay known known then known unknowns which means by doing all
+1:05:50
+of this still can you tell me what we have not figured it out as of yet
+1:05:56
+which is we actually did not figure out but we
+1:06:04
+know for example we figured out sorry we we have not
+1:06:10
+figured out how to solve caching but we know this caching problem exists. This
+1:06:14
+is known as known unknowns where okay I know what is my KU and what is my KK
+1:06:20
+which is what do I know right now okay this is what I know everything about
+1:06:25
+this is a failure modes and all known unknowns is I know that there's a
+1:06:28
+caching but I have not figured out the uh answer as of yet how to solve that
+1:06:37
+unknown known is I have not seen that error as of yet to resolve this unknown
+1:06:43
+known that's why we created the data set as well in the first place but not
+1:06:47
+obviously that we can get to know everything right so unknown known is
+1:06:54
+somebody it's like if something goes wrong I will know it where it is coming
+1:07:00
+from for example and then I will fix it right then you have this unknown
+1:07:08
+unknowns which means I'm riding on a road, suddenly a pothole
+1:07:16
+comes. I'm not sure because suddenly I'm at that speed where I don't know that
+1:07:20
+particular thing right at all. If I'm if I know after maybe 500 m there's a
+1:07:25
+breaker, I'm not going to accel accelerate my bike. But if I don't know
+1:07:31
+there is a breaker itself, finding having in the mind that yes there is a
+1:07:35
+breaker at that time I'll apply a brake is unknown known unknown. unknown says I
+1:07:40
+don't know is the ribbreaker at that point of time
+1:07:44
+neither I knew about it neither I don't know how to react because we are already
+1:07:49
+at that speed now if you think about it I like that
+1:07:55
+article not because it given a good framework to think about but it given a
+1:07:59
+very important aspect of saying can we create a kind of system that can
+1:08:09
+actually help us to fill all these information inside as per our
+1:08:15
+specifications and most probably you'll get things right after this and by the
+1:08:21
+way I'm still I I can still tomorrow come and say by the time if because I do
+1:08:26
+literature review almost every two days. Give me a second guys.
+1:10:08
+Guys, my you know the the the the the the biggest
+1:10:14
+I mean my responsibility is me telling my mate what to cook. Seriously, I mean
+1:10:20
+this is one of the hardest thing for me at least because she'll come every
+1:10:25
+single time and ask the same thing and my answer would be same but she'll still
+1:10:30
+ask and she'll still put at least 10 times bell so that I because usually I'm
+1:10:36
+asleep right so 10 times bell so I know that I'm awake and then she will ask the
+1:10:40
+same thing again and I'm telling the same thing you have
+1:10:44
+to do this you have to 200 g this 200 g this this that this that Yes.
+1:10:51
+Seriously, bro. I have given her everything. I have
+1:10:58
+given her a paper written on top of it. I've done everything. I don't know. She
+1:11:02
+She actually finds interesting to I if if I'm asleep, she will wake me up. I
+1:11:08
+mean, crazily. She'll throw water on me so that I'm because sometimes I sleep in
+1:11:11
+the morning and she'll throw water on me. So, just toana and what the hell,
+1:11:14
+man. I mean, that's fine. It's like
+1:11:19
+yes what to make I think she forgets in my
+1:11:24
+opinion she forgets and she's like always cautious I will make something
+1:11:28
+bad or something so she needs that setup or maybe she works maybe so much so she
+1:11:33
+needs the context switches and then maybe it works after some time
+1:11:41
+so I have understood I have to tell whatever needs to be cooked
+1:11:48
+Great guys. So coming back
+1:11:56
+if we can find known known known unknowns unknown knowns and unknowns
+1:12:03
+unknowns most probably we are almost there. So
+1:12:08
+how do we find it? Is it just like talking with a gip claude and all? No.
+1:12:12
+By doing all of this, creating the data set, doing the literature review, maybe
+1:12:19
+creating the input trajectory and output, creating those failure modes,
+1:12:24
+writing those failure modes and applying known unknowns, this framework on every
+1:12:30
+single component of what you just did. For example,
+1:12:36
+you will create your data input, trajectory, and output. You will create
+1:12:40
+a mini known known known unknowns unknown known unknown known for that
+1:12:46
+component you do the second part you create a failure modes what you'll do kk
+1:12:52
+unknown uku uyu for every single thing you're creating this small small
+1:12:58
+framework and then because this applies everywhere then once you want to create
+1:13:03
+the final plan you'll again do this kku uku it's not there that you do this one
+1:13:09
+short you continuously keep on doing this every single time whatever you work
+1:13:13
+on or whatever you think about designing something then ultimately answer this ku
+1:13:18
+ku and ku now if you think about it what we just
+1:13:23
+what what we ended up doing is being able to create a systematic plan where
+1:13:30
+every component we need what we're going to have an issue at least till certain
+1:13:33
+extent and a generalizable framework work. I
+1:13:40
+call this is a very big generalizable framework that anything new comes in I
+1:13:44
+should be able to solve that or put in some of the component of this.
+1:13:51
+Do you understand what I'm talking about? I'm saying even for literature
+1:13:54
+review guys even for phys I mean combination of the interaction domains
+1:13:59
+you're going to have this small framework ku uu ku uu something like
+1:14:03
+that that framework because the framework gives a very important piece
+1:14:08
+of harnessing the whole principles itself suddenly you'll have the right
+1:14:12
+set of small little file which does an amazing job and then you will take that
+1:14:17
+and put that in genesis so that it it has a cognitive overload.
+1:14:26
+Now, help me understand. We just now said
+1:14:50
+Prepare the data spec for we are by the way we
+1:14:58
+still at spec. Prepare the data input output tra trajectory. Even to do that
+1:15:04
+you have your ku uu uu ku framework. Create the failure modes. There can be
+1:15:10
+multiple failure modes. Even to identify the failure modes ku kk uu and all for
+1:15:15
+the approaches you do the literature review. for that also K that four 2x2
+1:15:20
+framework create the components and services for
+1:15:24
+features KK U all that again 2x2 framework
+1:15:28
+and then finally combine all of that and again create KK U DU and UU framework
+1:15:33
+now help me understand can we add iterative process to it which means can
+1:15:36
+we have a way to improve because in one shot it might not work
+1:15:47
+right. I mean it it it might work as well but can we have some process to it?
+1:15:52
+I iterative process so that we can keep on refining it.
+1:15:58
+How react? Okay, perfect.
+1:16:14
+Amazing feedback loops. So I will eventually
+1:16:31
+implement a loop. So when I code, it should keep on going back and changing
+1:16:37
+my stuff. a feedback loop which is absolutely
+1:16:42
+needed. When you actually go to the coding, your loops will be implemented
+1:16:47
+here as well. The work of the loop is very simple.
+1:16:53
+When you actually develop this component, let's say your data set, your
+1:16:57
+first first thing when you write your data set or maybe you know do some the
+1:17:03
+first part of your plan is that matches with what you have
+1:17:08
+planned. If not then write what exactly has
+1:17:14
+failed and then improve the further components and then come back
+1:17:20
+to your loops again. Here's a feedback loop. Now how do you
+1:17:26
+implement guys? This is going to be the way you can implement this is very
+1:17:29
+simple. Take out the transcript of the session and put this in clot. It will
+1:17:33
+create a skill for you or maybe a hardness for you to do this.
+1:17:37
+The idea is guys that imple as I said if you have got the right context and
+1:17:43
+design implementation has become so easier and right harnesses that
+1:17:48
+literally the transcript of this session will create the whole system for you
+1:17:52
+whatever I'm talking about you can never So the objective is never
+1:18:07
+to go from UU to KK. Objective is to note that there's some unknowns and
+1:18:12
+unknowns exists. You cannot find every breaker
+1:18:18
+from I mean there is one breaker in 2 km but you can be proactive enough to
+1:18:23
+identify the breaker at that point of time
+1:18:27
+that is will always be a prediction. That's
+1:18:31
+correct. Amazing. Yes. Moit.
+1:18:34
+>> Oh sorry I got the answer. the the last uh comment from because how how we know
+1:18:39
+unknown unknown unknowns right we we don't know is
+1:18:43
+>> yeah it's like let's say that you're riding a bike it's the the the way I
+1:18:47
+understand this is you're riding a bike because I ride a bike a lot so I can
+1:18:50
+actually relate we have a huge problem in night when whenever we go around 2
+1:18:55
+2:00 a.m. or 3:00 a.m. Let's say we go into some forest.
+1:18:59
+It's all unknowns. Unknowns. We are we are seeing our proactiveness is making
+1:19:04
+sure that we do not end up you know struggling in somebody's mouth. Right?
+1:19:11
+So how do we ensure that thing is not happening
+1:19:16
+that is the unknowns unknowns
+1:19:18
+>> and even happen it should be a fault tolerant right?
+1:19:21
+>> Yes it should be. Yeah exactly. We will talk
+1:19:25
+about the engineering right now.
+1:19:27
+>> Yeah. Okay. Yeah. Yeah. Got it. Yes.
+1:20:08
+Amazing. I told you, right?
+1:20:16
+Okay. So yeah, I mean
+1:20:22
+sometimes we do not that I I'm going to order something from Zato itself. This a
+1:20:28
+protein stuff I have to eat. Okay.
+1:20:34
+By the way, this is uh no. So basically chutney is a basic uh
+1:20:40
+sausages if you can think like that. You know in weekly India we call this a
+1:20:47
+Hindi wordness. Okay.
+1:21:07
+Amazing. So guys tell me how do you develop
+1:21:19
+engineering hardness so that we can code
+1:21:53
+Genesis kit guys. Yeah. Okay. First principle is amazing.
+1:22:04
+This is pretty much easy in my opinion. But again, people also spend I mean do
+1:22:10
+if if you don't have the right harness, you eventually end up doing the wrong
+1:22:13
+thing. You have a plan which you created from
+1:22:22
+all the spec. You have a spec to work on in my opinion. And also this recently
+1:22:30
+this genesis ka has and even and spoke about it.
+1:22:35
+You have three kind of loops. Okay,
+1:23:00
+one loop is your agentic coding which means you define your
+1:23:07
+we cannot call this loop and we can all call this yeah loops also or maybe we
+1:23:11
+can call this sub subh hardnesses of engineering harness as a sub harnesses.
+1:23:16
+So harness one, harness two, harness three in harness you have loops, you can
+1:23:22
+also have graphs, you can also have state, you can also have memories.
+1:23:26
+A harness can contain multiple abstractions.
+1:23:30
+Please understand loops,
+1:23:34
+memory, context, graph, much more things. Okay. So we'll call this is a
+1:23:41
+hardnesses. Hardness can have a loop. Harness can
+1:23:46
+have a so anything which comes new you'll automatically think in placing in
+1:23:51
+terms of hardness. Not a new component along with harness but a new component
+1:23:57
+under the harness. Just like loops came, we are talking about context. We also
+1:24:03
+set up a context memory using genesis scale. What what it is? It is under the
+1:24:08
+harness not with the hardness. Then suddenly you will create abstraction. So
+1:24:12
+whenever you look at something coming new, you start to think
+1:24:17
+for example you have seen that understanding is the new bottleneck.
+1:24:20
+understanding whatever concept which has been spoke in that for example they he
+1:24:24
+has spoke on much more things that comes in the harnessing which means one of the
+1:24:29
+component of harnessing not the with component of the harnessing it's not H
+1:24:35
+and then zed it's always the H
+1:24:41
+it comes under it that's it the terministicness to to the agent.
+1:24:51
+Exactly. That's what you know the whole thing is discussion is about. How do we
+1:24:56
+give or balance
+1:25:03
+deterministicity which is deterministic stuff with probabilistic stuff
+1:25:10
+when it should know? How do we maintain a trade-off? It's like precision recall
+1:25:15
+trade-off. How do you maintain the trade-off between both of it?
+1:25:18
+Because either of them is extremely dangerous. Make deterministic you're you
+1:25:23
+have a rules game. Make probabilistic you have much more issues than just
+1:25:27
+rules. Be somewhere in middle. So let's assume
+1:25:31
+I will take one example guys real example. So yesterday what happened
+1:25:43
+I was I developed an MCP-1 feature. Okay.
+1:25:52
+First I had my agentic coding loop. What it was doing? Very simple stuff.
+1:26:01
+agent coding loop given that it has
+1:26:06
+invariance. It has a spec. It has what to test. It
+1:26:14
+can actually our genesis kit does exactly this. It spawns out a new
+1:26:19
+independent verifier then runs through G0, G1, G2, all the way around to the
+1:26:25
+G6. Right? It ensures that loop is completed. I hope that agentic guy you
+1:26:30
+are comfortable with agentic genesis kit that it keeps on looping until the work
+1:26:35
+is completed right then an independent verifier
+1:26:41
+from our genesis kit is actually reviewing whether whatever you have
+1:26:44
+created is correct or not okay now what I did I pushed it to the now
+1:26:50
+what I what I did after this agent the developer vision developer vision was
+1:26:56
+also correct which means are my what is my developer vision This M1 should work
+1:27:00
+as per my input output trajectory what I've created or as per my vision at
+1:27:04
+least what I imagine it works it works okay then Genesis kit also saves this
+1:27:13
+into your checkpoints so we maintain the state so that next time when we resume
+1:27:17
+can resume from that but then there is another loop which I
+1:27:22
+call this as a real broad or dev loops what I did
+1:27:30
+I am a very I'm a kind of person who does not allows anyone to
+1:27:37
+be a blocker. So what I did
+1:27:42
+I did not went to the any other guy for review my PR this that this that those
+1:27:47
+things does not I mean we are not that big startup to review everything because
+1:27:51
+nothing will break we'll fix it in some time. So I said I was doing an
+1:27:54
+experiment I said okay let's because it works mechanically
+1:28:01
+deploy this in dev. It got deployed in dev amazingly well
+1:28:07
+and the loop was the the loop was again genesis kit was implemented in this loop
+1:28:12
+as well. G0 is already there G1 G2 all the G6 but a lot of improvements needed.
+1:28:19
+I did a lot of custom stuff there in the deployment stuff. This thing eventually
+1:28:25
+has a deploy loop. Okay, it succeeded. My agent said loop worked
+1:28:36
+but that loop was very specific to M1. It did not take in consideration of
+1:28:42
+everything and other things few things broke which means the new thing came and
+1:28:47
+it regressed back. Now obese thing was everyone was
+1:28:51
+shouting at me okay how can you do this? How can you do this? How how can you not
+1:28:55
+make the PR review before you pull this? How can you not do the how can you not
+1:28:59
+send to your send to our QA tester and all
+1:29:04
+I had a big fight like crazy fight not because of course it's a kind of
+1:29:09
+experiment which I'm doing and this is eventually not just about me you I mean
+1:29:15
+somebody coming and telling me okay this is how it should be done but I really
+1:29:18
+want to test a real failure which is happening in that particular moment and
+1:29:25
+I knew what the failure was failure was that it regressed back into some other
+1:29:29
+way and I'll tell you so I deployed it to production it it said perfectly yes
+1:29:36
+but it eventually regressed other way around now just imagine
+1:29:42
+what I did then then I did M2 this time
+1:29:49
+I eventually said same thing code using agentic loop this this correct
+1:29:55
+dev experience was also Correct. The testing on there I again deployed it but
+1:30:01
+this time my hardness was do not just check the files which is
+1:30:07
+affected but also open the real testing environment do from the what a user
+1:30:13
+usually does most of the time in our platform checked it any regression fix
+1:30:18
+it and then goes ahead and backs and deploys it again that loop only ended
+1:30:23
+when things worked fine here that regression did not happen. But then we
+1:30:29
+went a little bit deep into it. We said okay if assume
+1:30:37
+this prod and dev if I would have done the testing here
+1:30:44
+only in dev environment or developer experience not dev
+1:30:50
+developer experience. We could have caught the regression
+1:30:58
+which is which we caught here. Absolutely not. That regression could
+1:31:02
+have only be caught if it was in production
+1:31:06
+because in in SBL we have two different pipelines. So what happened? Back end
+1:31:09
+got deployed and front end has a different pipeline. It got stale. So
+1:31:12
+front end was calling the old back end but it was not there. So it was breaking
+1:31:16
+that memory because I have not worked in SBL core system. I'm only working on SBL
+1:31:20
+2.0 and SBL 2.0 is something which I'm working on and to to get it integrated
+1:31:25
+SBL 1.2 control does not have any context memory or any state.
+1:31:31
+So it regressed back. So even if we would have
+1:31:39
+ensured the regression on the DV environment which means not the dev your
+1:31:44
+developer experience doing multiple checks we could still not have got the
+1:31:49
+error which I saw in the pro. It was not my agent's error. It was not
+1:31:55
+my harnessing error. It was a problem of memory
+1:32:03
+which SBL 1.0 did not had. If SBL 1.0 it it had memory, it would automatically
+1:32:10
+would have had the regression checks there. How I got to know I was like I
+1:32:15
+was 100% confident on my system that this would not break at all
+1:32:21
+because the harnessing is so strict. Genesis is so strict in certain aspect.
+1:32:26
+I created a JSP type environment. JSpace is like you can think what your what
+1:32:30
+your model did or at least estimate what your model did
+1:32:34
+and model did what it intended to do. It looked for the memory in as well 1.2.
+1:32:40
+The memory was not up there. It said yes everything fit in fine. what even if
+1:32:48
+somebody a human would have worked on this without such context he or she is
+1:32:53
+intended to reg have those regressions now the thing which I'm saying is two
+1:33:02
+key information first
+1:33:06
+there can be hundreds of sub loops but there can be only three major loops such
+1:33:15
+as Agentic coding AC your developer vision. Do you imagine this feature
+1:33:20
+working the way you want which is just like product emails and all and actually
+1:33:25
+when it goes into the real feedbacks real users
+1:33:29
+the loop and there can be multiple loops each inside it which is a genesis kit
+1:33:33
+inside each one each genesis kit will power each other there can multiple
+1:33:39
+genesis kits inside each loops but at the same time if you understand what I'm
+1:33:43
+trying to say I am trying to say the reason why this has to be implemented
+1:33:49
+is please understand a very important
+1:33:53
+statement. Do you all agree with this or not? Loss
+1:34:00
+is equals to information. Just because I deployed something here,
+1:34:07
+I got a regression check, I'm going to never repeat the same mistake ever now
+1:34:13
+or anything near to that mistake, similar to that mistake. So the
+1:34:18
+beautiful part of this deployment loop is basically writing that state.md so
+1:34:23
+that it never repeats the same mistake or similar mistake the next time. So we
+1:34:27
+consider that as a loss and then go ahead with the information and save that
+1:34:33
+in some time. Always make sure that if your agent is
+1:34:40
+not performing your intended to do, go and
+1:34:45
+figure out the where it is failing, which component it is failing
+1:34:50
+and go and fix it. Do not fix it and say that agent is bad. It's your it's your
+1:34:57
+harnessing which is bad, not the agents. It is operating in the best possible way
+1:35:02
+we have written. Suddenly you need to be able to go and
+1:35:06
+fix that part into into your harnessing. So right now
+1:35:13
+SB 2.0 has been developed in such a way and is very simple.
+1:35:20
+I have a 2.0. What happens if any bugs gets
+1:35:27
+reported? Because it's build 2.0 do is harnessed
+1:35:32
+with context, memory, state, invariance, spec.
+1:35:37
+This bug will be following an agentic coding loop, developer experience loop
+1:35:42
+and our three loops which you talk talked about and the final product which
+1:35:47
+is the vision. This will reproduce the environment. This will eventually have a
+1:35:52
+genesis kit running and eventually will get an out certain output, right? and
+1:35:57
+fix the bug whatever the reason why it is able to fix the bug because 2.0 2 was
+1:36:01
+built using that harness custom memory states and variants etc
+1:36:06
+all the decision records so so it will be able to reproduce and probably fix
+1:36:11
+that bug then bug fixing is not the one part
+1:36:16
+developer experience which means that's where our humans comes into the play and
+1:36:20
+see if everything is right or maybe right now we have a humans we there we
+1:36:24
+have I also see the possibility of having an agents going and seeing by
+1:36:28
+making a particular human and reporting it to human
+1:36:31
+and then actually deploying in production and seeing if some if
+1:36:34
+something is regressing back or not and then saying bug fixed. Now here this
+1:36:41
+process is a heavily human based also is every time you have to verify before it
+1:36:48
+merges you need to make sure that the ticks are there which means you're
+1:36:52
+trying to identify what failures happened in this run and what it could
+1:36:58
+have prevented. what it could have prevented which is
+1:37:03
+basically considering loss is equals to information
+1:37:08
+that analogy this analogy may not work that's why you might have different I
+1:37:12
+mean human checkpoints depending upon your business but if something
+1:37:19
+changes I mean is some wrong things is going here then you want to fix that if
+1:37:24
+some wrong thing is going here you want to fix this if some wrong stuff is going
+1:37:29
+here you want fix this etc etc right so basically we're talking about your
+1:37:34
+engineering harness is a basically multiple chunks of
+1:37:39
+context state
+1:37:43
+loops etc etc whatever you might think about you will why context came
+1:37:48
+understand from the first place can you tell me why context came
+1:37:54
+why why there was a need of context provide environment.
+1:38:14
+>> No. So, okay. Very great. So, that we can get to know.
+1:38:18
+>> Yeah.
+1:38:18
+>> That we can get to know what it what it has done in past. But you truly
+1:38:22
+understand
+1:38:23
+>> we faced some issue with our agent.
+1:38:26
+>> Mhm.
+1:38:27
+>> So we thought about okay let's start maintaining context.
+1:38:31
+>> We faced some issue with something. We started talking about okay let's do
+1:38:34
+this. So we are really talking about there was some failure and because of
+1:38:38
+that failure we we talked about a new mechanism to solve that.
+1:38:42
+>> Correct.
+1:38:43
+>> Similarly your project will have their own set of engineering failures.
+1:38:49
+That engineering failures has to be written as a
+1:38:55
+harnessed has to be considered first information checking if it can be
+1:38:59
+generalizable and then going ahead and implementing that as an one of the
+1:39:04
+mechanism in your project so that it improves over the period of a
+1:39:10
+time that harnessing going is going to be improved.
+1:39:22
+Does does it make sense guys? Why context came? Context came because there
+1:39:27
+was a need for the context. How we figured out there was a need for the
+1:39:31
+context is actually figuring out key u
+1:39:37
+the error the failures. Similarly you will face failures. Do not run away
+1:39:42
+saying that it does not works because I see lot of people actually running away
+1:39:47
+and changing their path of not doing it but figure out why it
+1:39:52
+happened. Create a list of failures. Fix those failures. Create a general
+1:39:57
+mechanism to fix those failures. How how do you create the general
+1:40:02
+mechanism of fixing those failures? Let's say you get a context problem.
+1:40:08
+What will you do? multiple approaches design experiment
+1:40:20
+design try with each approaches see which one works
+1:40:25
+you will want to see see mostly this is what I do you don't have to do this but
+1:40:30
+if you're very interested in trying you can have someone problem to think about
+1:40:34
+maybe what industry is doing to solve that problem but if you really want to
+1:40:37
+go a little beyond that do literature view even in this a failure mode is a
+1:40:43
+prime example of you literally opening a set of prompts and then saying analyze
+1:40:47
+this 400 papers and tell me how we can do this
+1:40:52
+right so eventually your problem of CP will come in come into the place they
+1:40:57
+fix it your problem of maybe loops some problem it will 100% show some problem
+1:41:05
+your ability to be able to look from the magnifying perspective where are the
+1:41:11
+problems. For example, how are we learning in machine learning? How
+1:41:15
+regression was learning? For every data point, it was updating its ways based on
+1:41:19
+the loss so that we can get more closer to our
+1:41:24
+ground truth. Similarly, it happens here. We need to
+1:41:31
+be able to observe the right set of um failures
+1:41:40
+define a general mechanism to solve that failure. Why you cannot have a specific
+1:41:45
+mechanism? Why you cannot have if else statement? Anyone? Why I'm saying
+1:41:50
+general mechanism not this specialized mechanism?
+1:41:55
+>> Overfitting.
+1:41:56
+>> Overfitting. Amazing. Yeah. I mean this is a I mean it will overfit after some
+1:41:59
+time. So that's why we want uh general mechanism.
+1:42:04
+Now I don't want to see this session is not just about this is what you should
+1:42:10
+do. This session is more to deal with. You have two set of harnessing
+1:42:19
+spec and engineering. Every spec can have multi-level
+1:42:25
+harnessing which is sub harnessings. anything which should come in the
+1:42:31
+industry right now will fit either in one of it.
+1:42:35
+I don't think there is anything else. Let let let me let let me also prove you
+1:42:44
+why I think so. This was as part of my research with my
+1:43:01
+investor by the way to prove this to somebody that why I think I know the
+1:43:06
+harnessing is the Moi or cat.
+1:43:19
+>> Wow. Can Can I Can I call Moi in just a minute? Yes. Just a minute.
+1:43:28
+No, no, no.
+1:43:32
+>> Wow. See,
+1:43:35
+he's coming soon. By the way, this is going to be getting
+1:43:39
+to mob. Uh so it's because of uh the virtual
+1:43:54
+background it is actually
+1:43:56
+>> cutting down. Yeah. Yeah.
+1:44:02
+>> We are just waiting minute.
+1:44:09
+>> Great guys. So you know this was as per our research
+1:44:15
+process which means how Infosys works in general.
+1:44:27
+I asked how are you able to have a project P.
+1:44:46
+Hundreds of people, manager, thousands of software engineers to work
+1:44:55
+on that 10 thousands of such interns
+1:45:05
+for this project. They said, "I have a same context memory
+1:45:11
+problem. I have a same state problem. How did you
+1:45:15
+solve it? Nothing but constantly learning from the failures
+1:45:24
+and being able to orchestrate. This is what harnessing in humans looked like.
+1:45:30
+Previously harnessing was with humans but right now it's harnessing for
+1:45:34
+agents. You understand the level at which I mean
+1:45:40
+they have they must have created the hardnessing here. Hardnessing is
+1:45:43
+extremely hard because you are talking about creating what Infosys has created
+1:45:48
+with over 30 35 40 years. You your people are targeting to create the
+1:45:53
+harnessing in just one time. No, harnessing is a continuously evolving
+1:45:58
+change which you need to evolve after every
+1:46:02
+line of code which you write. Does this make sense guys?
+1:46:22
+Amazing. Any questions? Otherwise, we'll wrap up and we'll by the way this is all
+1:46:26
+the transcript which we'll take tomorrow and then we'll implement this in real
+1:46:29
+life. Any questions? The only thing which I
+1:46:38
+want Yeah. Yeah. Mo please go ahead.
+1:46:40
+>> Uh no it's off topic so you can continue.
+1:46:43
+>> Mhm. Sure. See the only thing is that what I would want from you guys is think
+1:46:50
+from the abstraction perspective. Do not think this from the integration
+1:46:58
+perspective. This is what I have to do. No this is a framework to think about
+1:47:03
+and extend your thinking. I'll be also continuously evolving my
+1:47:08
+stuff. Your idea is also continuously keep on evolving on top of it. Right?
+1:47:14
+Think about simple stuff. It does not have to be complicated.
+1:47:19
+But if I just have to tell you where to start the thinking, I think this entire
+1:47:23
+video should be your thinking process of how you should work natively to AI,
+1:47:27
+natively to your uh space design and natively to engineering design
+1:47:34
+and more importantly very very important at some point of time you will
+1:47:39
+automatically will okay graph came it will come inside the then that
+1:47:44
+information will not let you feel for you will think about integration or or
+1:47:50
+maybe you would have already integrated see a lot of times it happens to me hey
+1:47:54
+I have implemented this long back that that that that déjà vu comes why why it
+1:48:00
+comes because the system is so strict that I'm able to define a lot of things
+1:48:05
+even before it comes out and then if it comes out we give it a name
+1:48:10
+I will have some introductory I mean I will have some time you know subuser at
+1:48:14
+some time where I want to him to talk on how inforces did
+1:48:20
+they they scaled from maybe 5 10 people to the number of people which they have
+1:48:25
+right now. I still remember superstar selling managing 10,000 people under him
+1:48:30
+and like dude how do you do this because and how do you deliver on that one
+1:48:34
+project man dude it's not it's kind of crazy to even think think about that
+1:48:39
+okay can we can I just sit with you for 5 hours and then take something from you
+1:48:44
+okay these are the problems which you face this is how to think about it
+1:48:49
+and please understand this right now nobody I am very honest nobody in the
+1:48:56
+entire Internet is able to create a harness at least your competitors which
+1:49:02
+whoever your competitors are they are not able to create at all the harnesses
+1:49:08
+which it requires. So your idea is catch up with how catch
+1:49:16
+up with designing your own because you don't have any resources online. Every
+1:49:20
+other resource is talking about using this that tactic. Think from the first
+1:49:25
+principles. Think from the defined mindsets. Take this as a starting point.
+1:49:35
+Yeah, Mo, you can go now. Yeah, sorry. You can tell now.
+1:49:40
+>> Uh this is more of a the claw license perspective. So recently we got
+1:49:47
+enterprise license at company but like in just four to five rounds max it just
+1:49:53
+exhausted. So uh I mean are there any better ways
+1:49:59
+or we should go for a different model because even if you use OPUS or five it
+1:50:06
+just exhausting money like crazily and we have organization level now like
+1:50:11
+budget uh like thresholds applied.
+1:50:17
+So what would you suggest?
+1:50:21
+>> Mhm. See what I'm suggesting is
+1:50:34
+>> I thought about it because I think you will need to need tokens to be able to
+1:50:41
+do mistakes
+1:50:43
+>> and to learn
+1:50:44
+>> you cannot
+1:50:46
+>> I mean this wasn't happening before it was like I guess once they had changed a
+1:50:50
+model of usage. Uh yeah, it's like burning the entire
+1:50:58
+month of trades in just two to three days and I'm just I need to wait for
+1:51:01
+August to come to get new budget.
+1:51:08
+>> Let me suggest you something what I think about it.
+1:51:11
+>> Yeah, I'm happy to spend around 10K to 15K per month. But then it has to be
+1:51:16
+like a max threshold and we should be able to optimize that funds. That's
+1:51:20
+something I'm personally looking for.
+1:51:25
+>> So, I tested my $20 Claude plan with client pass. Client pass is five $5 a
+1:51:33
+month. It gives access to Gilm 5.2. This model, this model is close to Opus.
+1:51:41
+I mean, it's much more better than Opus at times, I feel. So maybe what you can
+1:51:48
+do but this utilizes credits at record speed the weak credits will be done in
+1:51:54
+the matter of no time. I feel that is only the one issue otherwise codex gives
+1:51:58
+a very nice usages which means that I don't suggest people to just use sonnet
+1:52:05
+sorry as well always use those models for orchestration and spawn different
+1:52:12
+models and always do it in terminals so that you can spawn multiple models
+1:52:17
+codex gives the right set of usages then you can use client pass which is $5
+1:52:24
+a month which is amazing In my opinion certainly given that you
+1:52:28
+will hit sometime rate limits are a little harder but if you can get it
+1:52:32
+filled with few credits it should be okay
+1:52:35
+but at the same time I feel recently this uh Z AI you know this go to Chinese
+1:52:41
+model guys I mean they are very powerful they have a good folding plan take $20
+1:52:46
+plan try it for a month see if it is good if it is not good to go to K2 which
+1:52:52
+is our Kimi Then if this now assume that this this
+1:52:59
+this this works usually I have a combination of codeex I have a
+1:53:04
+combination of claude I have a combination of bedrock I have
+1:53:07
+combination of klein I have these level of combinations now let's assume guys
+1:53:13
+that you are a you do you want credits right how do you get it a very simple
+1:53:19
+way is two ways directly. Email
+1:53:34
+or reach out or see if there is some program
+1:53:40
+of claude codec or any other such or to power research.
+1:53:50
+They generously give you credits. I got $50,000.
+1:54:00
+There are a lot of programs slot for nonprofits, slot for teachers. See,
+1:54:03
+you're not a teacher, right? But you can actually take it for clot for teacher.
+1:54:07
+But you have to reach out. You have to figure out that thing that is based on
+1:54:10
+your how you want to progress your program.
+1:54:16
+Then you have another way. Opening an LLP Indian company would cost
+1:54:58
+you close to 2,000 rupees to 3,000 rupees.
+1:55:03
+Similarly I think uh Rajita if you're in Sri Lanka there there might be some of
+1:55:06
+your maybe in India we have LLP private limited in US we have LLC's and all in
+1:55:11
+Sri Lanka it might be the organization call it a startup make it innovative get
+1:55:16
+AWS credits on top of it or GCP credits on top of it okay whatever it's very
+1:55:22
+easy by the way I I I've seen this they are creating dummy companies like this
+1:55:27
+yeah developer advocate I've seen people opening an LP Indian company and then
+1:55:31
+calling it as a startup, make it like little good, make a nice website, make a
+1:55:34
+privacy page, maybe you know, make it look good like a shell company and then
+1:55:38
+get the credits on top of it. It's being recorded, dude. Anyways, then what you
+1:55:44
+do otherwise You can't imagine how much I mean
+1:56:05
+credits these nonprofits and these loss making startups are making just to
+1:56:09
+showcase. We show that we are losing startup just to get credits
+1:56:14
+and then do not end up using your sonnet there. Use open source models. You will
+1:56:19
+be sorted for 3 years after that. So you can try a lot of things. That's
+1:56:25
+why I say I'm able to pump out billions and billions of tokens
+1:56:32
+every month to power my open-source research.
+1:56:39
+Thanks to my sponsors, I'm able to so I have a lot of sponsors in general who
+1:56:44
+actually helps me uh in these things. When I tell
+1:56:50
+sponsors, I really mean tiger data. I can you know I can actually embed the
+1:56:56
+close to you know tiger data is one of the uh
+1:57:01
+vector database company I have a sponsors for them for my research task
+1:57:05
+where I can have quadrillions of embeddings embedded at zero cost
+1:57:11
+so structure it right you'll be able to do
+1:57:16
+this it's very simple I mean I'm not saying you to scam anyone I'm saying you
+1:57:21
+generally doing open research but make sure that you are showing advocacy also.
+1:57:26
+Every month you're posting something on GitHub for other people
+1:57:31
+that's a way I think because I don't ever use my money in of
+1:57:43
+course I mean it's SBL's money but it's not just my personal money it's SBL's
+1:57:47
+money which we use. How SBL does it? We have a few subscriptions but at the same
+1:57:51
+time I am also a big fan of uh structuring things like a nonprofit.
+1:58:03
+>> Thanks. Thanks.
+1:58:07
+>> Oh yes we'll see you tomorrow. Make sure that
+1:58:11
+you take the transcript of this session and please understand this is one of the
+1:58:17
+I think
