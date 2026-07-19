@@ -1,0 +1,8 @@
+{
+  "name": "harness",
+  "version": "1.0.0",
+  "description": "Model-agnostic harness engineering plugin: 8 pipeline-stage skills (spec -> failure discovery -> research -> architecture -> engineering -> eval -> deploy) with a loss=information feedback loop. Every stage gate applies the KKUU 2x2, every loop writes state.md so no fixed mistake is ever repeated.",
+  "author": {
+    "name": "Harshraj"
+  }
+}

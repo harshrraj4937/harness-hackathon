@@ -41,11 +41,17 @@ export const harnessNodes: HarnessNode[] = [
 	{ id: 'deploy-harness', label: 'deployment-harness/\nSKILL.md', parentId: 'skills', kind: 'skill', note: 'stage 7' },
 
 	{ id: 'references', label: 'references/', parentId: 'root', kind: 'dir' },
-	{ id: 'kkuu', label: 'kkuu-framework.md', parentId: 'references', kind: 'file', note: 'Known-Known / Known-Unknown / Unknown-Known / Unknown-Unknown' },
-	{ id: 'loss-info', label: 'loss-equals-information.md', parentId: 'references', kind: 'file', note: 'state.md convention, failure ledger' },
+	{ id: 'kkuu', label: 'kkuu-framework.md', parentId: 'references', kind: 'file', note: 'the 2x2 gate, per stage boundary' },
+	{ id: 'loss-info', label: 'loss-equals-information.md', parentId: 'references', kind: 'file', note: 'state.md ledger schema' },
+	{ id: 'adapter', label: 'provider-adapter.md', parentId: 'references', kind: 'file', note: 'ONLY provider-specific file — model-agnostic seam' },
+
+	{ id: 'templates', label: 'templates/', parentId: 'root', kind: 'dir', note: 'dataset.md / failure-modes.md / state.md' },
 
 	{ id: 'demo', label: 'demo/', parentId: 'root', kind: 'dir' },
 	{ id: 'task-tracker', label: 'task-tracker/', parentId: 'demo', kind: 'demo', note: 'CLI built end-to-end via engineering-harness' },
+	{ id: 'tt-spec', label: 'spec/', parentId: 'task-tracker', kind: 'file', note: 'dataset (8 ex, 50% adversarial) + failure-modes + approaches + ADR' },
+	{ id: 'tt-evals', label: 'evals/', parentId: 'task-tracker', kind: 'demo', note: 'replays trajectories, per-failure-mode scoreboard, 8/8 green' },
+	{ id: 'tt-state', label: 'state.md', parentId: 'task-tracker', kind: 'demo', note: 'L1-L3 real ledger entries incl. 2 regression drills' },
 
 	{ id: 'tldraw-app', label: 'tldraw-app/', parentId: 'root', kind: 'dir', note: 'this board' },
 

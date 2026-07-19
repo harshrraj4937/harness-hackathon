@@ -1,0 +1,71 @@
+{
+  "examples": [
+    {
+      "id": "E1", "title": "add first task", "guards": ["F3"],
+      "steps": [
+        {"argv": ["add", "buy milk"], "exit": 0, "stdout_contains": "added #1"}
+      ],
+      "final_state": {"open_count": 1, "titles_open": ["buy milk"]}
+    },
+    {
+      "id": "E2", "title": "add with due date", "guards": ["F4"],
+      "steps": [
+        {"argv": ["add", "file taxes", "--due", "2026-07-31"], "exit": 0, "stdout_contains": "added #1"}
+      ],
+      "final_state": {"open_count": 1, "task_due": {"title": "file taxes", "due": "2026-07-31"}}
+    },
+    {
+      "id": "E3", "title": "list sorts by due date", "guards": ["F4"],
+      "steps": [
+        {"argv": ["add", "a", "--due", "2026-08-02"], "exit": 0},
+        {"argv": ["add", "b", "--due", "2026-08-01"], "exit": 0},
+        {"argv": ["list"], "exit": 0, "stdout_order": ["#2 b", "#1 a"]}
+      ],
+      "final_state": {"open_count": 2}
+    },
+    {
+      "id": "E4", "title": "complete a task by id", "guards": ["F2", "F3"],
+      "steps": [
+        {"argv": ["add", "ship demo"], "exit": 0},
+        {"argv": ["done", "1"], "exit": 0, "stdout_contains": "done #1"},
+        {"argv": ["list"], "exit": 0, "stdout_not_contains": "ship demo"}
+      ],
+      "final_state": {"open_count": 0}
+    },
+    {
+      "id": "E5", "title": "duplicate add refused", "guards": ["F1"],
+      "steps": [
+        {"argv": ["add", "buy milk"], "exit": 0},
+        {"argv": ["add", "buy milk"], "exit": 1, "stdout_contains": "duplicate of #1"}
+      ],
+      "final_state": {"open_count": 1}
+    },
+    {
+      "id": "E6", "title": "ambiguous done refused", "guards": ["F2"],
+      "steps": [
+        {"argv": ["add", "write report"], "exit": 0},
+        {"argv": ["add", "write email"], "exit": 0},
+        {"argv": ["done", "write"], "exit": 1, "stdout_contains": "ambiguous"},
+        {"argv": ["list"], "exit": 0, "stdout_order": ["#1 write report", "#2 write email"]}
+      ],
+      "final_state": {"open_count": 2}
+    },
+    {
+      "id": "E7", "title": "invalid due date rejected before write", "guards": ["F4"],
+      "steps": [
+        {"argv": ["add", "bad date", "--due", "31/07/2026"], "exit": 1, "stdout_contains": "invalid date"}
+      ],
+      "final_state": {"open_count": 0}
+    },
+    {
+      "id": "E8", "title": "ids never recycle", "guards": ["F5"],
+      "steps": [
+        {"argv": ["add", "one"], "exit": 0},
+        {"argv": ["done", "1"], "exit": 0},
+        {"argv": ["add", "two"], "exit": 0, "stdout_contains": "added #2"},
+        {"argv": ["list"], "exit": 0, "stdout_contains": "#2 two"}
+      ],
+      "final_state": {"open_count": 1}
+    }
+  ]
+}

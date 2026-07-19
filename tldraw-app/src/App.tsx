@@ -1,8 +1,9 @@
 import { useRef } from 'react'
 import { createShapeId, Editor, TLShapeId, Tldraw, toRichText } from 'tldraw'
 import 'tldraw/tldraw.css'
+import { drillNote, ledgerBox, loopRings } from './engineeringLoops'
 import { harnessNodes } from './harnessTree'
-import { pipelineEdges, pipelineStages } from './pipelineFlow'
+import { adapterStrip, kkuuGate, pipelineEdges, pipelineStages } from './pipelineFlow'
 
 const BOX_W = 240
 const BOX_H = 70
@@ -222,7 +223,150 @@ function drawHighLevelPipeline(editor: Editor, frameId: TLShapeId, offsetX: numb
 		})
 	}
 
+	// cross-cutting strips: KKUU gate + provider adapter, spanning all stages
+	const stripW = pipelineStages.length * PIPE_STEP - PIPE_GAP
+	const strips = [
+		{ y: offsetY + PIPE_H + 70, color: 'violet', data: kkuuGate },
+		{ y: offsetY + PIPE_H + 175, color: 'green', data: adapterStrip },
+	]
+	for (const s of strips) {
+		editor.createShape({
+			type: 'geo',
+			parentId: frameId,
+			x: offsetX,
+			y: s.y,
+			props: {
+				geo: 'rectangle',
+				w: stripW,
+				h: 50,
+				color: s.color as any,
+				fill: 'none',
+				dash: 'dashed',
+				richText: toRichText(s.data.label),
+				font: 'mono',
+				size: 's',
+				align: 'middle',
+				verticalAlign: 'middle',
+			},
+		})
+		editor.createShape({
+			type: 'text',
+			parentId: frameId,
+			x: offsetX,
+			y: s.y + 54,
+			props: { richText: toRichText(s.data.note), color: 'grey', size: 's', w: stripW, autoSize: false, font: 'draw' },
+		})
+	}
+
 	return pipelineStages.length * PIPE_STEP
+}
+
+function drawEngineeringZoom(editor: Editor, frameId: TLShapeId, offsetX: number, offsetY: number) {
+	const OUTER_W = 760
+	const OUTER_H = 460
+	const INSET = 70
+
+	loopRings.forEach((ring, i) => {
+		const x = offsetX + i * INSET
+		const y = offsetY + i * INSET
+		editor.createShape({
+			type: 'geo',
+			parentId: frameId,
+			x,
+			y,
+			props: {
+				geo: 'rectangle',
+				w: OUTER_W - i * INSET * 2,
+				h: OUTER_H - i * INSET * 2,
+				color: i === 2 ? 'orange' : 'blue',
+				fill: 'none',
+				dash: i === 2 ? 'solid' : 'dashed',
+				richText: toRichText(ring.label),
+				font: 'mono',
+				size: 's',
+				align: 'start',
+				verticalAlign: 'start',
+			},
+		})
+		editor.createShape({
+			type: 'text',
+			parentId: frameId,
+			x: offsetX + OUTER_W + 40,
+			y: offsetY + 30 + i * 90,
+			props: { richText: toRichText(`${ring.label}:\n${ring.note}`), color: 'grey', size: 's', w: 460, autoSize: false, font: 'draw' },
+		})
+	})
+
+	const ledgerId = createShapeId()
+	editor.createShape({
+		id: ledgerId,
+		type: 'geo',
+		parentId: frameId,
+		x: offsetX + 160,
+		y: offsetY + OUTER_H + 110,
+		props: {
+			geo: 'rectangle',
+			w: OUTER_W - 320,
+			h: 90,
+			color: 'red',
+			fill: 'solid',
+			dash: 'solid',
+			richText: toRichText(ledgerBox.label),
+			font: 'mono',
+			size: 'm',
+			align: 'middle',
+			verticalAlign: 'middle',
+		},
+	})
+	editor.createShape({
+		type: 'text',
+		parentId: frameId,
+		x: offsetX + OUTER_W + 40,
+		y: offsetY + OUTER_H + 90,
+		props: { richText: toRichText(ledgerBox.note), color: 'grey', size: 's', w: 460, autoSize: false, font: 'draw' },
+	})
+	editor.createShape({
+		type: 'text',
+		parentId: frameId,
+		x: offsetX,
+		y: offsetY + OUTER_H + 230,
+		props: { richText: toRichText(drillNote), color: 'red', size: 's', w: OUTER_W, autoSize: false, font: 'draw' },
+	})
+
+	// loops <-> ledger: loss goes down, information comes back
+	const down = createShapeId()
+	editor.createShape({
+		id: down,
+		type: 'arrow',
+		parentId: frameId,
+		x: 0,
+		y: 0,
+		props: {
+			color: 'red',
+			dash: 'solid',
+			kind: 'elbow',
+			richText: toRichText('any loop fails: append loss'),
+		},
+	})
+	editor.createBinding({ type: 'arrow', fromId: down, toId: ledgerId, props: { terminal: 'end', normalizedAnchor: { x: 0.25, y: 0 }, isPrecise: true, isExact: false, snap: 'none' } })
+	editor.updateShape({ id: down, type: 'arrow', props: { start: { x: offsetX + OUTER_W * 0.35, y: offsetY + OUTER_H } } as any })
+
+	const up = createShapeId()
+	editor.createShape({
+		id: up,
+		type: 'arrow',
+		parentId: frameId,
+		x: 0,
+		y: 0,
+		props: {
+			color: 'green',
+			dash: 'dashed',
+			kind: 'elbow',
+			richText: toRichText('read at session start: never repeat'),
+		},
+	})
+	editor.createBinding({ type: 'arrow', fromId: up, toId: ledgerId, props: { terminal: 'start', normalizedAnchor: { x: 0.75, y: 0 }, isPrecise: true, isExact: false, snap: 'none' } })
+	editor.updateShape({ id: up, type: 'arrow', props: { end: { x: offsetX + OUTER_W * 0.65, y: offsetY + OUTER_H } } as any })
 }
 
 function layoutAndDraw(editor: Editor) {
@@ -230,26 +374,39 @@ function layoutAndDraw(editor: Editor) {
 	const lowFrameId = createShapeId()
 
 	const HIGH_W = pipelineStages.length * PIPE_STEP + 200
-	const HIGH_H = 320
+	const HIGH_H = 560
 	editor.createShape({
 		id: highFrameId,
 		type: 'frame',
 		x: 0,
 		y: 0,
-		props: { w: HIGH_W, h: HIGH_H, name: 'HIGH-LEVEL — 7-Stage Harness Pipeline (with feedback loop)', color: 'black' },
+		props: { w: HIGH_W, h: HIGH_H, name: 'HIGH-LEVEL — 7-Stage Harness Pipeline + KKUU gate + provider adapter (model-agnostic seam)', color: 'black' },
 	})
 	drawHighLevelPipeline(editor, highFrameId, 80, 100)
 
+	const zoomFrameId = createShapeId()
+	const ZOOM_Y = HIGH_H + 200
+	const ZOOM_W = 1440
+	const ZOOM_H = 900
+	editor.createShape({
+		id: zoomFrameId,
+		type: 'frame',
+		x: 0,
+		y: ZOOM_Y,
+		props: { w: ZOOM_W, h: ZOOM_H, name: 'ZOOM — Engineering Harness: 3 nested loops writing the state.md ledger (proof-of-work stage)', color: 'black' },
+	})
+	drawEngineeringZoom(editor, zoomFrameId, 80, ZOOM_Y + 80)
+
 	const { totalWidth } = computeTreeLayout()
-	const LOW_Y = HIGH_H + 200
+	const LOW_Y = ZOOM_Y + ZOOM_H + 200
 	const LOW_W = Math.max(totalWidth + 200, 1200)
-	const LOW_H = 700
+	const LOW_H = 800
 	editor.createShape({
 		id: lowFrameId,
 		type: 'frame',
 		x: 0,
 		y: LOW_Y,
-		props: { w: LOW_W, h: LOW_H, name: 'LOW-LEVEL — Repo / Skill Structure', color: 'black' },
+		props: { w: LOW_W, h: LOW_H, name: 'LOW-LEVEL — Repo / Skill Structure (everything in this frame exists and runs: evals 8/8 green)', color: 'black' },
 	})
 	drawLowLevelTree(editor, lowFrameId, 80, LOW_Y + 80)
 

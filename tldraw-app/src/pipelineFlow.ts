@@ -16,6 +16,18 @@ export const pipelineStages: PipelineStage[] = [
 	{ id: 'deploy', label: 'Deployment\nHarness', note: 'ships + monitors; new regressions become new failure modes' },
 ]
 
+// cross-cutting strip under the pipeline: the KKUU gate applied at EVERY stage boundary
+export const kkuuGate = {
+	label: 'KKUU GATE — applied at every stage boundary (not once per project)',
+	note: 'KK -> invariant · KU -> research · UK -> detection · UU -> fault tolerance. Objective is not emptying UU; it is riding slower where potholes might be.',
+}
+
+// the model-agnostic seam
+export const adapterStrip = {
+	label: 'PROVIDER ADAPTER — the only provider-specific file',
+	note: 'skills are plain markdown + file conventions; new agent (Claude Code / Codex / Cursor / human) = one adapter row, zero skill changes. The abstraction survives model churn.',
+}
+
 // sequential edges idea->spec->failure->...->deploy, plus the feedback loop deploy->failure
 export const pipelineEdges: Array<{ from: string; to: string; label?: string; feedback?: boolean }> = [
 	{ from: 'idea', to: 'spec' },
